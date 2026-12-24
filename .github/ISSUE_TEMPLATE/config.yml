@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+- name: 私密反馈与安全报告
+  url: https://openvup.app/feedback/
+  about: 请选择「弹幕机」，并保存私密进度码。涉及安全问题，请在标题中标注「安全报告」。
+- name: 查询私密反馈进度
+  url: https://openvup.app/feedback/#progress
+  about: 使用提交时保存的进度码，请勿在公开区粘贴或截图。
